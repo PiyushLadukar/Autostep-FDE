@@ -1,0 +1,15 @@
+{
+  "A_random": {
+    "task_recall": 0.02,
+    "task_precision": 0.016,
+    "median_cost_error": null,
+    "top3_overlap": "0.44/3 (mean of 100 seeds)"
+  },
+  "B_raw_time": {
+    "task_recall": 0.0,
+    "task_precision": 0.0,
+    "median_cost_error": null,
+    "top3_overlap": "0/3",
+    "tasks_matched": []
+  }
+}

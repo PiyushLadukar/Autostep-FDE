@@ -1,0 +1,20 @@
+{
+  "run": "run_01",
+  "n_discovered": 7,
+  "task_recall": 0.375,
+  "task_precision": 0.429,
+  "median_cost_error": 0.094,
+  "top3_overlap": "2/3",
+  "tasks_matched": [
+    "T1",
+    "T3",
+    "T6"
+  ],
+  "missed": [
+    "T2",
+    "T4",
+    "T5",
+    "T7",
+    "T8"
+  ]
+}

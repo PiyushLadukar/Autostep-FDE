@@ -1,0 +1,155 @@
+{
+  "run": "run_01",
+  "metrics": {
+    "task_recall": 0.375,
+    "task_precision": 0.429,
+    "median_cost_error": 0.094,
+    "top3_overlap": "2/3"
+  },
+  "tasks": [
+    {
+      "task_id": "T1",
+      "name": "Order-status lookup and reply",
+      "true_cost": 224.0,
+      "matched": true,
+      "events_captured": 0.904,
+      "best_group_coverage": 0.904,
+      "best_group_purity": 0.98,
+      "why": "found"
+    },
+    {
+      "task_id": "T2",
+      "name": "Copy invoice data from PDF emails into accounting",
+      "true_cost": 315.0,
+      "matched": false,
+      "events_captured": 0.497,
+      "best_group_coverage": 0.497,
+      "best_group_purity": 0.958,
+      "why": "covered 49.7%, needed 50%"
+    },
+    {
+      "task_id": "T3",
+      "name": "Month-end AR aging report assembly",
+      "true_cost": 63.0,
+      "matched": true,
+      "events_captured": 1.0,
+      "best_group_coverage": 1.0,
+      "best_group_purity": 1.0,
+      "why": "found"
+    },
+    {
+      "task_id": "T4",
+      "name": "CRM update after customer calls",
+      "true_cost": 189.0,
+      "matched": false,
+      "events_captured": 0.233,
+      "best_group_coverage": 0.233,
+      "best_group_purity": 0.075,
+      "why": "merged with other tasks (group is only 7% this task)"
+    },
+    {
+      "task_id": "T5",
+      "name": "Screen resumes against a role rubric",
+      "true_cost": 200.0,
+      "matched": false,
+      "events_captured": 0.924,
+      "best_group_coverage": 0.924,
+      "best_group_purity": 0.477,
+      "why": "merged with other tasks (group is only 48% this task)"
+    },
+    {
+      "task_id": "T6",
+      "name": "Paste canned shipping-delay reply",
+      "true_cost": 84.0,
+      "matched": true,
+      "events_captured": 0.927,
+      "best_group_coverage": 0.903,
+      "best_group_purity": 1.0,
+      "why": "found"
+    },
+    {
+      "task_id": "T7",
+      "name": "Interview scheduling back-and-forth",
+      "true_cost": 160.0,
+      "matched": false,
+      "events_captured": 0.44,
+      "best_group_coverage": 0.44,
+      "best_group_purity": 0.969,
+      "why": "covered 44.0%, needed 50%"
+    },
+    {
+      "task_id": "T8",
+      "name": "Hunt for the latest price sheet or contract version",
+      "true_cost": 190.0,
+      "matched": false,
+      "events_captured": 0.896,
+      "best_group_coverage": 0.896,
+      "best_group_purity": 0.393,
+      "why": "merged with other tasks (group is only 39% this task)"
+    }
+  ],
+  "groups": [
+    {
+      "group": 0,
+      "est_weekly_cost": 518.78,
+      "events": 1355,
+      "composition": {
+        "T5": 647,
+        "T8": 532,
+        "T4": 101,
+        "NONE": 73
+      }
+    },
+    {
+      "group": 1,
+      "est_weekly_cost": 201.75,
+      "events": 1727,
+      "composition": {
+        "T1": 1693,
+        "T6": 34
+      }
+    },
+    {
+      "group": 2,
+      "est_weekly_cost": 173.78,
+      "events": 448,
+      "composition": {
+        "T2": 429,
+        "NONE": 19
+      }
+    },
+    {
+      "group": 3,
+      "est_weekly_cost": 76.14,
+      "events": 1318,
+      "composition": {
+        "T6": 1318
+      }
+    },
+    {
+      "group": 4,
+      "est_weekly_cost": 60.21,
+      "events": 8,
+      "composition": {
+        "T3": 8
+      }
+    },
+    {
+      "group": 5,
+      "est_weekly_cost": 56.56,
+      "events": 128,
+      "composition": {
+        "T7": 124,
+        "NONE": 4
+      }
+    },
+    {
+      "group": 6,
+      "est_weekly_cost": 49.01,
+      "events": 40,
+      "composition": {
+        "NONE": 40
+      }
+    }
+  ]
+}

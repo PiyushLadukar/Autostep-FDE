@@ -1,0 +1,12 @@
+{
+  "name": "Kestrel Supply Co. (fictional)",
+  "description": "A made-up 10-person B2B distributor. Every person, title, vendor and number is invented.",
+  "window": {"start": "2026-01-05", "working_days": 20, "note": "Mon-Fri, 4 weeks. Weekly figures = window total / 4."},
+  "hourly_rate_usd_assumed": {"support": 28, "finance": 42, "sales_ops": 45, "recruiting": 40},
+  "people": [
+    {"id": "p01", "role": "support"},    {"id": "p02", "role": "support"},    {"id": "p03", "role": "support"},
+    {"id": "p04", "role": "finance"},    {"id": "p05", "role": "finance"},    {"id": "p06", "role": "finance"},
+    {"id": "p07", "role": "sales_ops"},  {"id": "p08", "role": "sales_ops"},
+    {"id": "p09", "role": "recruiting"}, {"id": "p10", "role": "recruiting"}
+  ]
+}

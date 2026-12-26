@@ -1,0 +1,279 @@
+{
+  "run": "run_02",
+  "module": "discover",
+  "per_dataset": {
+    ".": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.028,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "heldout\\seed_21": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.069,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "heldout\\seed_33": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.059,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "heldout\\seed_45": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.051,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "final_test\\seed_101": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.043,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "final_test\\seed_102": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.074,
+      "top3_overlap": "2/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "final_test\\seed_103": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.072,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "final_test\\seed_104": {
+      "task_recall": 1.0,
+      "task_precision": 1.0,
+      "median_cost_error": 0.034,
+      "top3_overlap": "3/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 8,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "hard_test\\seed_201": {
+      "task_recall": 1.0,
+      "task_precision": 0.889,
+      "median_cost_error": 0.078,
+      "top3_overlap": "2/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 9,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "hard_test\\seed_202": {
+      "task_recall": 1.0,
+      "task_precision": 0.889,
+      "median_cost_error": 0.071,
+      "top3_overlap": "2/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 9,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    },
+    "hard_test\\seed_203": {
+      "task_recall": 1.0,
+      "task_precision": 0.889,
+      "median_cost_error": 0.066,
+      "top3_overlap": "2/3",
+      "tasks_matched": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "n_discovered": 9,
+      "fix_accuracy": 1.0,
+      "over_automation": 0.0,
+      "false_agent_tasks": 0,
+      "wrong_fixes": {}
+    }
+  },
+  "summary": {
+    "dev": {
+      "n_datasets": 1,
+      "recall_mean": 1.0,
+      "precision_mean": 1.0,
+      "cost_err_median": 0.028,
+      "top3_mean": 3,
+      "fix_accuracy_mean": 1.0,
+      "over_automation_mean": 0.0,
+      "false_agent_tasks_total": 0
+    },
+    "heldout": {
+      "n_datasets": 3,
+      "recall_mean": 1.0,
+      "precision_mean": 1.0,
+      "cost_err_median": 0.059,
+      "top3_mean": 3,
+      "fix_accuracy_mean": 1.0,
+      "over_automation_mean": 0.0,
+      "false_agent_tasks_total": 0
+    },
+    "final": {
+      "n_datasets": 4,
+      "recall_mean": 1.0,
+      "precision_mean": 1.0,
+      "cost_err_median": 0.057,
+      "top3_mean": 2.75,
+      "fix_accuracy_mean": 1.0,
+      "over_automation_mean": 0.0,
+      "false_agent_tasks_total": 0
+    },
+    "hard": {
+      "n_datasets": 3,
+      "recall_mean": 1.0,
+      "precision_mean": 0.889,
+      "cost_err_median": 0.071,
+      "top3_mean": 2,
+      "fix_accuracy_mean": 1.0,
+      "over_automation_mean": 0.0,
+      "false_agent_tasks_total": 0
+    }
+  }
+}

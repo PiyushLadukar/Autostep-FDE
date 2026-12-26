@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {"task_id": "T1", "name": "Order-status lookup and reply", "people": ["p01","p02","p03"],
+     "minutes_per_run": 4, "runs_per_week_per_person": 40, "best_fix": "AGENT",
+     "why": "High volume, structured lookup, templated answer. Good agent candidate with human fallback.",
+     "steps": [
+       {"app": "Helpdesk", "title": "Ticket #{n} - Where is my order?", "action": "read", "share": 0.2},
+       {"app": "OrderAdmin", "title": "Orders - #{n}", "action": "read", "share": 0.3},
+       {"app": "Chrome", "title": "Carrier tracking - {carrier}", "action": "read", "share": 0.3},
+       {"app": "Helpdesk", "title": "Reply - Ticket #{n}", "action": "type", "share": 0.2}]},
+    {"task_id": "T2", "name": "Copy invoice data from PDF emails into accounting", "people": ["p04","p05","p06"],
+     "minutes_per_run": 6, "runs_per_week_per_person": 25, "best_fix": "EXISTING_TOOL",
+     "why": "The accounting system they already pay for has invoice capture. Turn it on, don't build an agent.",
+     "steps": [
+       {"app": "Outlook", "title": "Invoice {vendor} - Inbox", "action": "read", "share": 0.2},
+       {"app": "PDFViewer", "title": "INV-{n}.pdf", "action": "read", "share": 0.3, "alt_app": "Chrome"},
+       {"app": "AccountingApp", "title": "New Bill - {vendor}", "action": "type", "share": 0.5}]},
+    {"task_id": "T3", "name": "Month-end AR aging report assembly", "people": ["p04","p05"],
+     "minutes_per_run": 180, "runs_per_week_per_person": 0.25, "schedule": "month_end", "best_fix": "PROCESS",
+     "why": "Rare but long. A standard template and checklist fixes most of it. Looks big in any single session, small per week.",
+     "steps": [
+       {"app": "Excel", "title": "AR_aging_{month}.xlsx", "action": "type", "share": 0.4, "alt_app": "GoogleSheets"},
+       {"app": "Excel", "title": "Collections_export.csv", "action": "copy", "share": 0.3},
+       {"app": "Excel", "title": "Credit_notes_{month}.xlsx", "action": "copy", "share": 0.2},
+       {"app": "Outlook", "title": "AR aging - send to CFO", "action": "type", "share": 0.1}]},
+    {"task_id": "T4", "name": "CRM update after customer calls", "people": ["p07","p08"],
+     "minutes_per_run": 7, "runs_per_week_per_person": 18, "best_fix": "AGENT",
+     "why": "Call notes to CRM fields is structured extraction. Agent drafts, human confirms.",
+     "steps": [
+       {"app": "Notion", "title": "Call notes - {account}", "action": "read", "share": 0.3},
+       {"app": "CRM", "title": "{account} - Opportunity", "action": "type", "share": 0.5},
+       {"app": "CRM", "title": "Tasks - Next step", "action": "type", "share": 0.2}]},
+    {"task_id": "T5", "name": "Screen resumes against a role rubric", "people": ["p09","p10"],
+     "minutes_per_run": 5, "runs_per_week_per_person": 30, "best_fix": "LEAVE_ALONE",
+     "why": "Looks repetitive, but it is a hiring decision that needs human judgment and carries fairness/legal risk. Do not automate the decision.",
+     "steps": [
+       {"app": "ATS", "title": "Candidate {n} - Resume", "action": "read", "share": 0.55},
+       {"app": "GoogleDocs", "title": "Role rubric - {role}", "action": "read", "share": 0.2},
+       {"app": "ATS", "title": "Candidate {n} - Scorecard", "action": "type", "share": 0.25}]},
+    {"task_id": "T6", "name": "Paste canned shipping-delay reply", "people": ["p01","p02","p03"],
+     "minutes_per_run": 1, "runs_per_week_per_person": 60, "best_fix": "EXISTING_TOOL",
+     "why": "Cheap per run, constant. The helpdesk's saved-replies/macros feature solves it.",
+     "steps": [
+       {"app": "Helpdesk", "title": "Ticket #{n} - Delayed shipment", "action": "read", "share": 0.4},
+       {"app": "Helpdesk", "title": "Reply - Ticket #{n}", "action": "paste", "share": 0.6}]},
+    {"task_id": "T7", "name": "Interview scheduling back-and-forth", "people": ["p09","p10"],
+     "minutes_per_run": 10, "runs_per_week_per_person": 12, "best_fix": "PROCESS",
+     "why": "Send a shared scheduling link instead of email ping-pong. No new software needed.",
+     "steps": [
+       {"app": "Outlook", "title": "Re: Interview availability - {name}", "action": "type", "share": 0.5},
+       {"app": "Calendar", "title": "Find a time - {role}", "action": "click", "share": 0.3},
+       {"app": "ATS", "title": "Candidate {n} - Schedule", "action": "type", "share": 0.2}]},
+    {"task_id": "T8", "name": "Hunt for the latest price sheet or contract version", "people": ["p01","p02","p03","p04","p05","p06","p07","p08","p09","p10"],
+     "minutes_per_run": 6, "runs_per_week_per_person": 5, "best_fix": "AGENT",
+     "why": "Cross-team search problem. A search assistant over the shared drive is a reasonable fit; a naming convention would help too.",
+     "steps": [
+       {"app": "FileExplorer", "title": "Shared Drive - {folder}", "action": "click", "share": 0.5},
+       {"app": "Excel", "title": "{docname}_v{k}.xlsx", "action": "read", "share": 0.3, "alt_app": "Word"},
+       {"app": "Slack", "title": "#{channel} - Is this the latest?", "action": "type", "share": 0.2}]}
+  ]
+}

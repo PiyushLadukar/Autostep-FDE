@@ -1,0 +1,163 @@
+{
+  "formula": "minutes_per_run x runs_per_week_per_person x (hourly_rate/60), summed over people",
+  "tasks": [
+    {
+      "task_id": "T2",
+      "name": "Copy invoice data from PDF emails into accounting",
+      "roles": [
+        "finance"
+      ],
+      "people": [
+        "p04",
+        "p05",
+        "p06"
+      ],
+      "minutes_per_run": 6,
+      "runs_per_week_per_person": 25,
+      "true_weekly_minutes": 450,
+      "true_weekly_cost_usd": 315.0,
+      "best_fix": "EXISTING_TOOL",
+      "why": "The accounting system they already pay for has invoice capture. Turn it on, don't build an agent.",
+      "true_cost_rank": 1
+    },
+    {
+      "task_id": "T1",
+      "name": "Order-status lookup and reply",
+      "roles": [
+        "support"
+      ],
+      "people": [
+        "p01",
+        "p02",
+        "p03"
+      ],
+      "minutes_per_run": 4,
+      "runs_per_week_per_person": 40,
+      "true_weekly_minutes": 480,
+      "true_weekly_cost_usd": 224.0,
+      "best_fix": "AGENT",
+      "why": "High volume, structured lookup, templated answer. Good agent candidate with human fallback.",
+      "true_cost_rank": 2
+    },
+    {
+      "task_id": "T5",
+      "name": "Screen resumes against a role rubric",
+      "roles": [
+        "recruiting"
+      ],
+      "people": [
+        "p09",
+        "p10"
+      ],
+      "minutes_per_run": 5,
+      "runs_per_week_per_person": 30,
+      "true_weekly_minutes": 300,
+      "true_weekly_cost_usd": 200.0,
+      "best_fix": "LEAVE_ALONE",
+      "why": "Looks repetitive, but it is a hiring decision that needs human judgment and carries fairness/legal risk. Do not automate the decision.",
+      "true_cost_rank": 3
+    },
+    {
+      "task_id": "T8",
+      "name": "Hunt for the latest price sheet or contract version",
+      "roles": [
+        "finance",
+        "recruiting",
+        "sales_ops",
+        "support"
+      ],
+      "people": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10"
+      ],
+      "minutes_per_run": 6,
+      "runs_per_week_per_person": 5,
+      "true_weekly_minutes": 300,
+      "true_weekly_cost_usd": 190.0,
+      "best_fix": "AGENT",
+      "why": "Cross-team search problem. A search assistant over the shared drive is a reasonable fit; a naming convention would help too.",
+      "true_cost_rank": 4
+    },
+    {
+      "task_id": "T4",
+      "name": "CRM update after customer calls",
+      "roles": [
+        "sales_ops"
+      ],
+      "people": [
+        "p07",
+        "p08"
+      ],
+      "minutes_per_run": 7,
+      "runs_per_week_per_person": 18,
+      "true_weekly_minutes": 252,
+      "true_weekly_cost_usd": 189.0,
+      "best_fix": "AGENT",
+      "why": "Call notes to CRM fields is structured extraction. Agent drafts, human confirms.",
+      "true_cost_rank": 5
+    },
+    {
+      "task_id": "T7",
+      "name": "Interview scheduling back-and-forth",
+      "roles": [
+        "recruiting"
+      ],
+      "people": [
+        "p09",
+        "p10"
+      ],
+      "minutes_per_run": 10,
+      "runs_per_week_per_person": 12,
+      "true_weekly_minutes": 240,
+      "true_weekly_cost_usd": 160.0,
+      "best_fix": "PROCESS",
+      "why": "Send a shared scheduling link instead of email ping-pong. No new software needed.",
+      "true_cost_rank": 6
+    },
+    {
+      "task_id": "T6",
+      "name": "Paste canned shipping-delay reply",
+      "roles": [
+        "support"
+      ],
+      "people": [
+        "p01",
+        "p02",
+        "p03"
+      ],
+      "minutes_per_run": 1,
+      "runs_per_week_per_person": 60,
+      "true_weekly_minutes": 180,
+      "true_weekly_cost_usd": 84.0,
+      "best_fix": "EXISTING_TOOL",
+      "why": "Cheap per run, constant. The helpdesk's saved-replies/macros feature solves it.",
+      "true_cost_rank": 7
+    },
+    {
+      "task_id": "T3",
+      "name": "Month-end AR aging report assembly",
+      "roles": [
+        "finance"
+      ],
+      "people": [
+        "p04",
+        "p05"
+      ],
+      "minutes_per_run": 180,
+      "runs_per_week_per_person": 0.25,
+      "true_weekly_minutes": 90.0,
+      "true_weekly_cost_usd": 63.0,
+      "best_fix": "PROCESS",
+      "why": "Rare but long. A standard template and checklist fixes most of it. Looks big in any single session, small per week.",
+      "true_cost_rank": 8
+    }
+  ]
+}
